@@ -30,8 +30,6 @@ def game(user):
     print(f"Computador escolheu: {computador}")
 
     return resultado(user, computador)
-    return jogar_novamente()
-
 
 user = input("Qual é a sua escolha? [0: Pedra, 1: Papel, 2: Tesoura]")
 
